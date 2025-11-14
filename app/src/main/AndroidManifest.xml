@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+    <application
+        android:name=".GboxMailApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GboxMail360">
+        
+        <!-- Google API Key for Gmail API -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_api_key" />
+        <activity
+            android:name=".template.TemplatePreviewActivity"
+            android:exported="false" />
+        <!-- Auth Activity (Launcher - First Screen) -->
+        <activity
+            android:name=".auth.AuthActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.GboxMail360">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.GboxMail360" /> <!-- HTML Viewer Activity -->
+        <activity
+            android:name=".HtmlViewerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GboxMail360" /> <!-- Template Activities -->
+        <activity
+            android:name=".template.TemplateListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GboxMail360" />
+        <activity
+            android:name=".template.TemplateEditorActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GboxMail360" /> <!-- Email Campaign Activities -->
+        <activity
+            android:name=".emailcampign.SelectActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GboxMail360" />
+        <activity
+            android:name=".emailcampign.EmailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GboxMail360" />
+        <activity
+            android:name=".gmailcontact.GmailContactActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GboxMail360" />
+    </application>
+
+</manifest>

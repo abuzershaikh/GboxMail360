@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gbox Mail360</string>
+    <!-- Google API Key for Gmail API -->
+    <string name="google_api_key">AIzaSyDuiYyJfrwTsvCqAHaSnpYhj7nisbFGblo</string>
+</resources>

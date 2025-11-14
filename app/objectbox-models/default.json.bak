@@ -1,0 +1,90 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:7212744989473758364",
+      "lastPropertyId": "5:6896705395081037413",
+      "name": "Contact",
+      "properties": [
+        {
+          "id": "1:3986920364695465071",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6136992919756030862",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "3:3002402891390551014",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "4:6308263164681275922",
+          "name": "addedAt",
+          "type": 6
+        },
+        {
+          "id": "5:6896705395081037413",
+          "name": "contactListId",
+          "indexId": "1:8991465687063703254",
+          "type": 11,
+          "flags": 520,
+          "relationTarget": "ContactList"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:4750241686780367328",
+      "lastPropertyId": "4:291935961694895704",
+      "name": "ContactList",
+      "properties": [
+        {
+          "id": "1:4181781033554465450",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:9128380102714209181",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:7962013742874634015",
+          "name": "createdAt",
+          "type": 6
+        },
+        {
+          "id": "4:291935961694895704",
+          "name": "totalContacts",
+          "type": 5
+        }
+      ],
+      "relations": [
+        {
+          "id": "1:7947992188825956868",
+          "name": "contacts",
+          "targetId": "1:7212744989473758364"
+        }
+      ]
+    }
+  ],
+  "lastEntityId": "2:4750241686780367328",
+  "lastIndexId": "1:8991465687063703254",
+  "lastRelationId": "1:7947992188825956868",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
